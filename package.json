@@ -1,0 +1,7 @@
+{
+  "name": "com.nettle.xr.nettlebox-sdk",
+  "displayName": "NettleBox Tracking SDK",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Windows x64 tracking libraries for the NettleBox system."
+}
